@@ -1,6 +1,12 @@
 # Building-a-Student-Database-Part-2
 
-A Bash script that queries a PostgreSQL database of students, majors and courses. It is part of the freeCodeCamp Relational Databases certification.
+## Overview
+
+This project shows how I design, query and automate a relational database. I used PostgreSQL to store data about students, majors and courses, and wrote a Bash script that pulls useful insights from it, such as which courses are linked to the most students.
+
+**Skills demonstrated:** SQL queries, table joins, data aggregation, Bash scripting, database backup and restore.
+
+It is part of the freeCodeCamp Relational Databases certification.
 
 ## Files
 
@@ -21,8 +27,8 @@ The `students` database has four tables:
 `student_info.sh` uses a `PSQL` variable to run queries with `psql` and prints the results with `echo`. It includes queries that:
 
 - Filter and sort students by name, GPA and major.
-- Join several tables (`INNER JOIN ... USING`) to relate students, majors and courses.
-- Use `GROUP BY`, `HAVING` and `COUNT` to list courses by how many students are linked to them.
+- Join several tables to relate students, majors and courses.
+- Group and count data to list courses by how many students are linked to them.
 
 Example of the last query's expected output:
 
@@ -48,12 +54,13 @@ UNIX
    ./student_info.sh
    ```
 
-## Technologies
+## Skills and Tools
 
-- Bash
-- PostgreSQL
-- SQL (joins, aggregate functions)
+- **SQL / PostgreSQL:** querying and combining data across multiple tables
+- **Bash scripting:** automating database tasks from the command line
+- **Database backups:** exporting and restoring a database with `pg_dump`
 
 ## Notes
 
 This project was completed as part of the freeCodeCamp Relational Databases curriculum. It contains no credentials or personal data.
+
